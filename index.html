@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>신유경 | 자빈드서울 사업기획/운영 PM 포트폴리오</title>
+<meta name="description" content="국내외 사업 운영, 해외 거래처 관리, KPI·CRM 체계로 증명하는 사업기획/운영 PM 신유경의 자빈드서울 지원 포트폴리오입니다.">
+<meta property="og:title" content="신유경 | 자빈드서울 사업기획/운영 PM 포트폴리오">
+<meta property="og:description" content="크로스보더 운영, KPI 대시보드, 프로세스 표준화, AI 운영 시스템으로 증명하는 PM 포트폴리오">
+<meta name="theme-color" content="#0B1220">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --ink:#101828;
+  --ink-2:#344054;
+  --muted:#667085;
+  --line:#E4E7EC;
+  --line-2:#D0D5DD;
+  --paper:#FFFFFF;
+  --bg:#F7F8FA;
+  --panel:#F2F4F7;
+  --navy:#0B1220;
+  --blue:#2563EB;
+  --blue-soft:#EFF6FF;
+  --teal:#0D9488;
+  --teal-soft:#ECFDF5;
+  --gold:#B7791F;
+  --gold-soft:#FFFAEB;
+  --rose:#D92D20;
+  --rose-soft:#FEF3F2;
+  --green:#079455;
+  --shadow:0 20px 60px rgba(16,24,40,.08);
+  --shadow-sm:0 10px 28px rgba(16,24,40,.07);
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  margin:0;
+  font-family:'Pretendard','Apple SD Gothic Neo',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(37,99,235,.35);outline-offset:3px}
+.wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:30;
+  border-bottom:1px solid rgba(228,231,236,.86);
+  background:rgba(255,255,255,.84);
+  backdrop-filter:blur(18px) saturate(1.45);
+}
+.topbar .wrap{height:66px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;white-space:nowrap}
+.brand i{width:26px;height:26px;border-radius:8px;background:var(--navy);display:grid;place-items:center;color:#fff;font-style:normal;font-size:13px}
+.nav{display:flex;align-items:center;gap:18px;font-size:13px;color:var(--muted);font-weight:700}
+.nav a:hover{color:var(--blue)}
+.nav .contact{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+section{padding:96px 0}
+.hero{
+  padding:88px 0 86px;
+  background:
+    radial-gradient(900px 420px at 18% 0%, rgba(37,99,235,.08), transparent 58%),
+    linear-gradient(180deg,#fff 0%,#F7F8FA 100%);
+}
+.hero .wrap{width:min(1500px,calc(100% - 96px))}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(500px,.82fr);gap:46px 64px;align-items:start}
+.hero-copy{max-width:900px}
+.kicker{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;color:var(--ink-2);font-size:12px;font-weight:800;box-shadow:var(--shadow-sm)}
+.kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(7,148,85,.12)}
+h1{margin:28px 0 0;font-size:64px;line-height:1.06;letter-spacing:-.045em}
+.hero-lead-card{
+  margin:0;
+  min-height:100%;
+  padding:30px;
+  border:1px solid var(--line);
+  border-radius:24px;
+  background:rgba(255,255,255,.82);
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.lead-intro{margin:0;color:var(--muted);font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
+.lead-focus{margin:12px 0 0;font-size:22px;line-height:1.52;color:var(--ink-2);font-weight:700}
+.lead-focus b{color:var(--navy);background:linear-gradient(180deg,transparent 58%,rgba(37,99,235,.14) 0)}
+.capability-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}
+.capability-chip{
+  min-height:74px;
+  padding:13px 12px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:#fff;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+}
+.capability-chip span{font-size:11px;color:var(--blue);font-weight:950;letter-spacing:.08em;text-transform:uppercase}
+.capability-chip b{font-size:14px;letter-spacing:-.01em;word-break:keep-all}
+.growth-equation{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px}
+.eq-item{padding:8px 10px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:13px;font-weight:900}
+.eq-arrow{color:var(--line-2);font-weight:900}
+.hero-evidence{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.18fr) minmax(500px,.82fr);gap:24px 64px;align-items:stretch}
+.hero-side-stack{display:grid;gap:18px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:13px;padding:13px 17px;font-size:14px;font-weight:850;border:1px solid var(--line);background:#fff;box-shadow:0 8px 22px rgba(16,24,40,.05)}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.proof-strip{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0}
+.proof{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 16px;box-shadow:var(--shadow-sm);min-height:128px;display:flex;flex-direction:column;justify-content:space-between}
+.proof .num{font-size:34px;line-height:1;font-weight:950;letter-spacing:-.045em;color:var(--navy)}
+.proof .label{font-size:12.5px;color:var(--muted);font-weight:800;margin-top:14px;line-height:1.38}
+.hero-card{background:var(--navy);border-radius:28px;color:#fff;padding:24px;box-shadow:0 28px 70px rgba(11,18,32,.22)}
+.hero-card .cap{display:flex;justify-content:space-between;color:#98A2B3;font-size:12px;font-weight:800;margin-bottom:20px}
+.mini-dashboard{display:grid;gap:14px}
+.mini-row{display:grid;grid-template-columns:78px 1fr 58px;gap:12px;align-items:center;font-size:13px}
+.mini-row .bar{height:10px;background:rgba(255,255,255,.12);border-radius:999px;overflow:hidden}
+.mini-row .fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#2DD4BF,#60A5FA)}
+.mini-row strong{text-align:right}
+.hero-card .memo{margin-top:22px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);border-radius:18px;padding:18px}
+.memo h3{margin:0 0 8px;font-size:16px}
+.memo p{margin:0;color:#D0D5DD;font-size:13px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:32px}
+.section-head > div{max-width:980px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:900;margin-bottom:9px}
+h2{font-size:42px;line-height:1.16;letter-spacing:-.035em;margin:0}
+.section-head p,.section-note{margin:12px 0 0;color:var(--muted);font-size:16px;max-width:980px;word-break:keep-all}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+.growth-map{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.growth-step{padding:22px;background:#fff;border:1px solid var(--line);border-radius:18px;position:relative;min-height:190px}
+.growth-step:not(:last-child):after{content:"";position:absolute;right:-12px;top:50%;width:12px;height:1px;background:var(--line-2)}
+.growth-step .idx{width:30px;height:30px;border-radius:9px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:13px}
+.growth-step h3{margin:18px 0 8px;font-size:20px;letter-spacing:-.02em}
+.growth-step p{margin:0;color:var(--muted);font-size:13px}
+.metric-pill{display:inline-flex;margin-top:14px;padding:6px 9px;border-radius:999px;background:var(--panel);font-size:12px;font-weight:800;color:var(--ink-2)}
+.dash-grid{display:grid;grid-template-columns:1.38fr .62fr;gap:18px}
+.dashboard{padding:22px}
+.dash-top{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:18px}
+.dash-top h3{margin:0;font-size:18px}
+.dash-top span{font-size:12px;color:var(--muted);font-weight:700}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff}
+.kpi .name{font-size:12px;color:var(--muted);font-weight:800}
+.kpi .value{font-size:26px;font-weight:900;letter-spacing:-.03em;margin-top:5px}
+.kpi .delta{font-size:12px;margin-top:4px;color:var(--green);font-weight:800}
+.funnel-chart{margin-top:18px;border:1px solid var(--line);border-radius:18px;padding:18px;background:linear-gradient(180deg,#fff,#F9FAFB)}
+.funnel-row{display:grid;grid-template-columns:92px 1fr 62px;gap:12px;align-items:center;margin:11px 0;font-size:13px;font-weight:800}
+.funnel-track{height:18px;background:#EAECF0;border-radius:999px;overflow:hidden}
+.funnel-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--teal));border-radius:999px}
+.alert-stack{display:grid;gap:12px}
+.alert{padding:18px;border-radius:18px;border:1px solid var(--line);background:#fff}
+.alert b{display:block;font-size:14px;margin-bottom:7px}
+.alert p{margin:0;color:var(--muted);font-size:13px}
+.alert.blue{background:var(--blue-soft);border-color:#BFDBFE}
+.alert.gold{background:var(--gold-soft);border-color:#FEDF89}
+.alert.green{background:var(--teal-soft);border-color:#A7F3D0}
+.result-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.result-card{padding:22px}
+.result-card .big{font-size:42px;line-height:1;font-weight:950;letter-spacing:-.04em}
+.result-card .tag{display:inline-block;margin:12px 0 14px;padding:5px 8px;border-radius:999px;background:var(--panel);font-size:12px;color:var(--muted);font-weight:850}
+.psr{display:grid;gap:9px}
+.psr div{border-top:1px solid var(--line);padding-top:10px;font-size:13px;color:var(--ink-2)}
+.psr b{color:var(--ink);margin-right:7px}
+.case-grid{display:grid;gap:18px}
+.case{display:grid;grid-template-columns:310px 1fr;border:1px solid var(--line);border-radius:24px;background:#fff;overflow:hidden;box-shadow:var(--shadow-sm)}
+.case-side{background:var(--navy);color:#fff;padding:26px}
+.case-side .label{font-size:12px;color:#98A2B3;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.case-side h3{margin:12px 0 10px;font-size:26px;line-height:1.18;letter-spacing:-.03em}
+.case-side p{margin:0;color:#D0D5DD;font-size:14px}
+.case-matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line)}
+.case-cell{background:#fff;padding:20px;min-height:134px}
+.case-cell .t{font-size:12px;font-weight:950;color:var(--blue);letter-spacing:.08em;text-transform:uppercase}
+.case-cell p{margin:9px 0 0;font-size:13.5px;color:var(--ink-2)}
+.operating-grid{display:grid;grid-template-columns:repeat(9,1fr);gap:9px}
+.op{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 10px;text-align:center;min-height:96px;display:flex;flex-direction:column;justify-content:center}
+.op strong{font-size:13px}
+.op span{font-size:11px;color:var(--muted);margin-top:6px}
+.branch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.branch{padding:22px}
+.branch h3{margin:0 0 12px;font-size:21px}
+.branch .line{height:8px;background:#EAECF0;border-radius:999px;overflow:hidden;margin:12px 0}
+.branch .line i{display:block;height:100%;background:linear-gradient(90deg,var(--rose),var(--gold),var(--green));border-radius:999px}
+.branch dl{display:grid;gap:10px;margin:16px 0 0}
+.branch dt{font-size:12px;color:var(--blue);font-weight:950;text-transform:uppercase}
+.branch dd{margin:0;font-size:13px;color:var(--ink-2)}
+.crm{display:grid;grid-template-columns:repeat(8,1fr);gap:10px}
+.journey{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;min-height:132px;position:relative}
+.journey:not(:last-child):after{content:"";position:absolute;right:-9px;top:37px;width:8px;height:1px;background:var(--line-2)}
+.journey .day{font-size:11px;color:var(--muted);font-weight:900}
+.journey h3{margin:8px 0;font-size:15px}
+.journey p{margin:0;color:var(--muted);font-size:12px}
+.launch{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.launch-board{padding:24px}
+.launch-steps{display:grid;gap:10px}
+.launch-step{display:grid;grid-template-columns:34px 1fr 88px;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.launch-step .no{width:34px;height:34px;border-radius:10px;background:var(--blue-soft);color:var(--blue);display:grid;place-items:center;font-weight:900}
+.launch-step b{font-size:14px}
+.launch-step span{font-size:12px;color:var(--muted);text-align:right;font-weight:800}
+.sheet-ui{overflow:hidden}
+.sheet-bar{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.sheet-dot{width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:20px 0 0 var(--gold),40px 0 0 #F04438}
+.sheet-title{margin-left:46px;font-size:13px;font-weight:850;color:var(--ink-2)}
+.sheet-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:900px;font-size:12.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;white-space:nowrap}
+th{background:#F9FAFB;color:var(--muted);font-weight:900}
+td.good{color:var(--green);font-weight:900}
+td.warn{color:var(--rose);font-weight:900}
+td.formula{color:var(--blue);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+.automation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+.auto{padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.auto b{font-size:13px}
+.auto p{font-size:12px;color:var(--muted);margin:6px 0 0}
+.tool-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.tool{padding:18px;border:1px solid var(--line);border-radius:18px;background:#fff;display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;font-weight:950;color:#fff;font-size:13px}
+.logo.gs{background:#0F9D58}.logo.sb{background:#3ECF8E}.logo.ai{background:#0B1220}.logo.cl{background:#CC785C}.logo.gh{background:#111827}
+.tool b{display:block;font-size:14px}.tool span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.fit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.fit{padding:22px;border-left:4px solid var(--blue)}
+.fit h3{margin:0 0 12px;font-size:20px}
+.fit .match{display:grid;gap:8px}
+.fit .match div{font-size:13px;color:var(--ink-2);padding:10px;background:var(--panel);border-radius:12px}
+.closing{background:var(--navy);color:#fff;padding:84px 0}
+.closing-grid{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.closing h2{font-size:48px}
+.closing p{color:#D0D5DD;max-width:760px;font-size:18px}
+.closing .contact-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:20px;min-width:280px}
+.contact-card a{display:block;color:#fff;font-weight:800;margin-top:8px}
+.foot{padding:24px 0;color:var(--muted);font-size:12px;text-align:center;background:#fff;border-top:1px solid var(--line)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s ease}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:1040px){
+  .hero-grid,.hero-evidence,.dash-grid,.launch,.closing-grid{grid-template-columns:1fr}
+  .hero{padding-top:82px}
+  .hero .wrap{width:min(100% - 48px,1180px)}
+  .hero-card{max-width:720px}
+  .capability-grid{grid-template-columns:repeat(3,1fr)}
+  .growth-map,.result-grid,.branch-grid,.fit-grid{grid-template-columns:1fr 1fr}
+  .case{grid-template-columns:1fr}
+  .case-matrix{grid-template-columns:1fr 1fr}
+  .operating-grid{grid-template-columns:repeat(3,1fr)}
+  .crm{grid-template-columns:repeat(4,1fr)}
+  .tool-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:760px){
+  .wrap{width:min(100% - 32px,1180px)}
+  .hero .wrap{width:min(100% - 32px,1180px)}
+  .nav a:not(.contact){display:none}
+  section{padding:64px 0}
+  .hero{padding:62px 0 58px}
+  h1{font-size:44px}
+  h2{font-size:32px}
+  .hero-lead-card{padding:18px;border-radius:20px}
+  .lead-focus{font-size:18px}
+  .capability-grid{grid-template-columns:1fr 1fr}
+  .proof .num{font-size:30px}
+  .proof-strip,.kpi-grid,.growth-map,.result-grid,.branch-grid,.case-matrix,.automation-grid,.fit-grid,.tool-grid{grid-template-columns:1fr}
+  .crm{grid-template-columns:1fr 1fr}
+  .operating-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){
+  .crm,.operating-grid,.capability-grid{grid-template-columns:1fr}
+  .launch-step{grid-template-columns:34px 1fr}
+  .launch-step span{text-align:left;grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="페이지 맨 위로"><i>PM</i> 신유경 | Global Ops Portfolio</a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#framework">Framework</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#cases">Case</a>
+      <a href="#system">System</a>
+      <a href="#fit">Javin Fit</a>
+      <a class="contact" href="mailto:ceres0409@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="kicker">Javin de Seoul — Business Planning &amp; Operations PM Application</div>
+        <h1>단순 운영 실행이 아닌<br>글로벌 확장의 운영을<br>관리하는 PM</h1>
+      </div>
+      <aside class="hero-card" aria-label="PM 관점 요약 대시보드">
+        <div class="cap"><span>Global Ops Control Room</span><span>Weekly PM View</span></div>
+        <div class="mini-dashboard">
+          <div class="mini-row"><span>방문 전환</span><div class="bar"><i class="fill" style="width:68%"></i></div><strong>+7%p</strong></div>
+          <div class="mini-row"><span>객단가</span><div class="bar"><i class="fill" style="width:74%"></i></div><strong>+21%</strong></div>
+          <div class="mini-row"><span>재방문</span><div class="bar"><i class="fill" style="width:63%"></i></div><strong>+10%p</strong></div>
+          <div class="mini-row"><span>오픈 안정화</span><div class="bar"><i class="fill" style="width:80%"></i></div><strong>80%</strong></div>
+          <div class="mini-row"><span>해외 제휴</span><div class="bar"><i class="fill" style="width:58%"></i></div><strong>10곳</strong></div>
+        </div>
+        <div class="memo">
+          <h3>PM의 질문</h3>
+          <p>채널과 국가가 늘었는가보다 중요한 것은 “어느 지점에서 운영이 새고 있는가”입니다.</p>
+        </div>
+      </aside>
+      <div class="hero-evidence">
+        <div class="hero-lead-card" aria-label="핵심 경험과 PM 관점">
+          <p class="lead-intro">Experience Scope</p>
+          <div class="capability-grid">
+            <div class="capability-chip"><span>01</span><b>크로스보더 사업 운영</b></div>
+            <div class="capability-chip"><span>02</span><b>KPI · CRM 체계</b></div>
+            <div class="capability-chip"><span>03</span><b>해외 파트너 관리</b></div>
+            <div class="capability-chip"><span>04</span><b>프로세스 구축</b></div>
+            <div class="capability-chip"><span>05</span><b>AI 운영 시스템</b></div>
+          </div>
+          <p class="lead-focus">
+            저는 국내외 사업을 <b>운영 구조로 쪼개고</b>,
+            병목을 찾아 <b>체계로 바꿔온 PM</b>입니다.
+          </p>
+          <div class="growth-equation" aria-label="글로벌 사업 고객 여정 구조">
+            <span class="eq-item">유치</span><span class="eq-arrow">→</span>
+            <span class="eq-item">상담</span><span class="eq-arrow">→</span>
+            <span class="eq-item">전환</span><span class="eq-arrow">→</span>
+            <span class="eq-item">경험</span><span class="eq-arrow">→</span>
+            <span class="eq-item">유지</span>
+          </div>
+        </div>
+        <div class="hero-side-stack">
+          <div class="hero-actions">
+            <a class="btn primary" href="#dashboard">Ops Dashboard 보기</a>
+            <a class="btn" href="#cases">Case Study 보기</a>
+          </div>
+          <div class="proof-strip">
+            <div class="proof"><div class="num">+7%p</div><div class="label">상담/예약 대비 방문 전환 개선</div></div>
+            <div class="proof"><div class="num">+21%</div><div class="label">프로모션 구조 개선 후 객단가</div></div>
+            <div class="proof"><div class="num">+10%p</div><div class="label">CRM 후속관리 3개월 재방문률</div></div>
+            <div class="proof"><div class="num">10곳</div><div class="label">해외 사업 의료기관 제휴 구조 구축</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="framework">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Global Ops Framework</div>
+          <h2>글로벌 사업의 성장은 한 번의 캠페인이 아니라<br>고객 여정 전체의 운영으로 만들어집니다</h2>
+          <p>자빈드서울의 사업기획/운영 PM에게 필요한 역량은 업무를 수행하는 것이 아니라, 국내외 채널의 실행과 운영 효율을 하나의 구조로 연결하는 일입니다.</p>
+        </div>
+      </div>
+      <div class="growth-map reveal">
+        <div class="growth-step"><div class="idx">01</div><h3>Acquire</h3><p>현지 이벤트, 채널별 유입, 국가별 타깃 니즈를 읽고 유치 구조를 설계합니다.</p><span class="metric-pill">유입 · 채널 믹스</span></div>
+        <div class="growth-step"><div class="idx">02</div><h3>Convert</h3><p>문의 응대, 상담 채널, 커뮤니케이션의 병목을 숫자로 관리합니다.</p><span class="metric-pill">상담 전환율</span></div>
+        <div class="growth-step"><div class="idx">03</div><h3>Purchase</h3><p>상담이 결제와 방문 확정으로 이어지는 접점을 개선합니다.</p><span class="metric-pill">결제율 · 객단가</span></div>
+        <div class="growth-step"><div class="idx">04</div><h3>Experience</h3><p>현장 운영과 서비스 품질이 만족과 리뷰로 이어지도록 관리합니다.</p><span class="metric-pill">만족도 · 리뷰</span></div>
+        <div class="growth-step"><div class="idx">05</div><h3>Retain</h3><p>사후케어와 상태 기반 메시지로 재구매 시나리오를 운영합니다.</p><span class="metric-pill">재구매 · LTV</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Global Ops Dashboard</div>
+          <h2>PM은 국내외 사업을 지표 체계로 관리합니다</h2>
+          <p>유치부터 재구매까지 하나의 보드로 연결해, 경영진과 실무자가 같은 숫자를 보도록 설계합니다. 실제로 KPI 4종 퍼널 체계를 설계해 월간 운영했습니다.</p>
+        </div>
+      </div>
+      <div class="dash-grid">
+        <div class="panel dashboard reveal">
+          <div class="dash-top"><h3>크로스보더 사업 월간 운영 보드</h3><span>운영 KPI 4종 퍼널 · 실제 운영 구조</span></div>
+          <div class="kpi-grid">
+            <div class="kpi"><div class="name">방문 전환</div><div class="value">+7%p</div><div class="delta">응대 병목 재설계</div></div>
+            <div class="kpi"><div class="name">객단가</div><div class="value">+21%</div><div class="delta">상품 구조 개선</div></div>
+            <div class="kpi"><div class="name">재방문</div><div class="value">+10%p</div><div class="delta">CRM 3개월</div></div>
+            <div class="kpi"><div class="name">오픈 안정화</div><div class="value">80%</div><div class="delta">3개월 내 매출</div></div>
+            <div class="kpi"><div class="name">해외 제휴</div><div class="value">10곳</div><div class="delta">의료기관 공급망</div></div>
+            <div class="kpi"><div class="name">상담 채널</div><div class="value">단일화</div><div class="delta">LINE 표준화</div></div>
+            <div class="kpi"><div class="name">AI 리포트</div><div class="value">자동화</div><div class="delta">수작업 보고 대체</div></div>
+            <div class="kpi"><div class="name">운영 KPI</div><div class="value">4종</div><div class="delta">퍼널 정례 운영</div></div>
+          </div>
+          <div class="funnel-chart" aria-label="운영 KPI 4종 퍼널">
+            <div class="funnel-row"><span>상담회 유치</span><div class="funnel-track"><i class="funnel-fill" style="width:100%"></i></div><strong>KPI 01</strong></div>
+            <div class="funnel-row"><span>화상상담</span><div class="funnel-track"><i class="funnel-fill" style="width:64%"></i></div><strong>KPI 02</strong></div>
+            <div class="funnel-row"><span>결제</span><div class="funnel-track"><i class="funnel-fill" style="width:44%"></i></div><strong>KPI 03</strong></div>
+            <div class="funnel-row"><span>시술 전환</span><div class="funnel-track"><i class="funnel-fill" style="width:30%"></i></div><strong>KPI 04</strong></div>
+          </div>
+        </div>
+        <aside class="alert-stack reveal">
+          <div class="alert blue"><b>PM Alert 01 · 상담 전환 하락</b><p>응대 시간대와 채널별 편차를 분리해 상담 스크립트와 인력 배치를 조정합니다.</p></div>
+          <div class="alert gold"><b>PM Alert 02 · 국가별 편차</b><p>국가·채널별 성과를 분리해 프로모션 메시지와 운영 우선순위를 재정렬합니다.</p></div>
+          <div class="alert green"><b>PM Alert 03 · 재구매 기회</b><p>사후케어 D+30 리마인드와 고객 상태 기반 메시지로 CRM 세그먼트를 운영합니다.</p></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="results">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Results With Reasons</div>
+          <h2>숫자는 결과, PM은 이유까지 설명합니다</h2>
+          <p>뷰티·의료 소비자를 대상으로 한 운영에서 검증한 성장 레버입니다. 소비자 브랜드의 채널 운영에도 같은 구조가 적용됩니다.</p>
+        </div>
+      </div>
+      <div class="result-grid">
+        <article class="panel result-card reveal">
+          <div class="big">+7%p</div><span class="tag">전환율</span>
+          <div class="psr">
+            <div><b>Problem</b>문의는 있으나 방문 전환이 낮음</div>
+            <div><b>Solution</b>응대 스크립트, 예약 리마인드, 채널별 CTA 재정비</div>
+            <div><b>Result</b>상담/예약 대비 방문 전환 개선</div>
+          </div>
+        </article>
+        <article class="panel result-card reveal">
+          <div class="big">+21%</div><span class="tag">객단가</span>
+          <div class="psr">
+            <div><b>Problem</b>저가 이벤트 중심으로 매출 질 저하</div>
+            <div><b>Solution</b>니즈별 패키지, 업셀링 포인트, 상품 믹스 재구성</div>
+            <div><b>Result</b>평균 결제액 상승</div>
+          </div>
+        </article>
+        <article class="panel result-card reveal">
+          <div class="big">+10%p</div><span class="tag">재방문</span>
+          <div class="psr">
+            <div><b>Problem</b>첫 구매 이후 후속관리 부재</div>
+            <div><b>Solution</b>D+1/D+7/D+30 CRM 시나리오와 리마인드 메시지 설계</div>
+            <div><b>Result</b>3개월 재방문률 개선</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Case Studies</div>
+          <h2>프로젝트를 경력 나열이 아니라<br>PM 사고 과정으로 보여줍니다</h2>
+        </div>
+      </div>
+      <div class="case-grid">
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 01 · Cross-border Operations</div>
+            <h3>아무것도 없던 일본 시장에서 운영 구조를 만들다</h3>
+            <p>메디힘 · 일본 고객 대상 사업 운영</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>일본 고객 대상 서비스를 언어, 현지 접점, 신뢰 기반이 모두 없는 상태에서 시작해야 했습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>고객 여정을 유치, 상담, 입국, 시술, 사후케어로 분해해 이탈 지점과 필요한 신뢰 장치를 정의했습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>현지 오프라인 접점과 단일 커뮤니케이션 채널이 있어야 온라인 유입이 전환으로 이어집니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>도쿄 상담회를 기획부터 현장 운영까지 완주했습니다. 클리닉 3곳과 현지 파트너를 조율하고 LINE 단일 채널 체계를 구축했습니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>상담회 참가 고객이 화상상담과 결제 상담으로 이어지는 후속 전환 체계가 반복 운영 가능한 구조로 정착했습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>해외 확장은 마케팅 이전에, 현지 고객이 신뢰할 수 있는 운영 체계의 설계가 먼저입니다.</p></div>
+          </div>
+        </article>
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 02 · Data &amp; AI Operations</div>
+            <h3>흩어진 데이터를 의사결정하는 대시보드로 만들다</h3>
+            <p>이뻐(IPPEO) · 화상상담 플랫폼 CRM 구축</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>상담과 고객 데이터가 앱, 시트, 메신저에 흩어져 있어 어느 단계에서 전환이 새는지 볼 수 없었습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>필요한 것은 새 툴 도입이 아니라, 데이터를 한 화면으로 모으고 다음 액션을 알려주는 운영 시스템이었습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>개발 리소스가 없어도 AI를 활용하면 PM이 직접 시스템을 구축하고 개선할 수 있습니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>PHP, Supabase, OpenAI 기반 CRM 대시보드를 직접 구축했습니다. 상담 동기화, AI 의견 분석, 전환예정 고객과 기대매출 자동 집계, AI 리포트 생성까지 운영합니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>상담부터 전환까지의 여정이 하나의 대시보드로 통합되고, 수작업 보고가 자동 집계로 대체되었습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>작은 조직에서 PM의 실행력은 기획서가 아니라 실제로 돌아가는 시스템으로 증명됩니다.</p></div>
+          </div>
+        </article>
+        <article class="case reveal">
+          <div class="case-side">
+            <div class="label">Case 03 · Process &amp; Team System</div>
+            <h3>사람에 의존하던 운영을 팀의 표준으로 바꾸다</h3>
+            <p>메디힘 · 운영팀 프로세스 표준화</p>
+          </div>
+          <div class="case-matrix">
+            <div class="case-cell"><div class="t">Problem</div><p>고객 응대의 품질과 기준이 담당자 개인의 경험에 의존해, 사람이 바뀌면 운영이 흔들렸습니다.</p></div>
+            <div class="case-cell"><div class="t">Analysis</div><p>응대 이력을 분석해 고객 등급별로 필요한 서비스 수준과 커뮤니케이션 타이밍이 다름을 확인했습니다.</p></div>
+            <div class="case-cell"><div class="t">Hypothesis</div><p>기준을 문서가 아닌 코드와 보드로 만들면 주니어도 같은 품질로 실행할 수 있습니다.</p></div>
+            <div class="case-cell"><div class="t">Action</div><p>등급별 차등 서비스 기준의 응대 매뉴얼을 표준화하고, 케어 메시지 코드 체계와 발송보드 자동화, KPI·OKR 실행시트를 구축했습니다.</p></div>
+            <div class="case-cell"><div class="t">Result</div><p>개인 역량에 의존하던 응대가 표준 체계로 이관되어, 운영팀 누구나 같은 기준으로 실행하는 구조가 되었습니다.</p></div>
+            <div class="case-cell"><div class="t">Learning</div><p>프로세스 개선의 목적은 통제가 아니라, 팀 전체가 같은 품질로 실행하게 만드는 것입니다.</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="operation">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Global Operating System</div>
+          <h2>크로스보더 운영 경험을 사업 운영 체계로 변환합니다</h2>
+          <p>해외 파트너 관리부터 데이터 운영까지, 국내외 사업에 필요한 운영 레버를 한 흐름으로 관리했습니다.</p>
+        </div>
+      </div>
+      <div class="operating-grid reveal">
+        <div class="op"><strong>Market</strong><span>국가별 시장 운영</span></div>
+        <div class="op"><strong>Partner</strong><span>해외 거래처 관리</span></div>
+        <div class="op"><strong>Channel</strong><span>채널 운영</span></div>
+        <div class="op"><strong>CS</strong><span>응대 품질</span></div>
+        <div class="op"><strong>Manual</strong><span>운영 표준화</span></div>
+        <div class="op"><strong>CRM</strong><span>재구매 설계</span></div>
+        <div class="op"><strong>Data</strong><span>KPI · 대시보드</span></div>
+        <div class="op"><strong>Revenue</strong><span>매출 관리</span></div>
+        <div class="op"><strong>Launch</strong><span>신규 채널 · 이벤트</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ninety">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">First 90 Days</div>
+          <h2>입사 후 90일,<br>운영 PM이 만들 세 가지</h2>
+          <p>아래는 채용 공고와 공개된 정보만으로 세운 가설입니다. 입사 후 실제 데이터와 팀의 우선순위로 검증하고 조정하겠습니다.</p>
+        </div>
+      </div>
+      <div class="branch-grid">
+        <article class="panel branch reveal">
+          <h3>D+0–30 · 구조 파악</h3>
+          <div class="line"><i style="width:33%"></i></div>
+          <dl>
+            <dt>목표</dt><dd>사업 구조와 병목을 데이터로 이해</dd>
+            <dt>실행</dt><dd>채널·국가별 매출 데이터 구조와 흐름 파악, 해외 거래처 커뮤니케이션 히스토리 정리</dd>
+            <dt>산출</dt><dd>운영에서 반복적으로 새는 병목 3가지 정의</dd>
+          </dl>
+        </article>
+        <article class="panel branch reveal">
+          <h3>D+31–60 · 보이게 만들기</h3>
+          <div class="line"><i style="width:66%"></i></div>
+          <dl>
+            <dt>목표</dt><dd>모두가 같은 숫자를 보는 운영 보드</dd>
+            <dt>실행</dt><dd>채널별 매출·운영 KPI 보드 구축, 반복 업무(리포트·거래처 커뮤니케이션) 템플릿화</dd>
+            <dt>산출</dt><dd>지표 하락의 원인을 분리해 보는 운영 리포트 정례화</dd>
+          </dl>
+        </article>
+        <article class="panel branch reveal">
+          <h3>D+61–90 · 체계로 남기기</h3>
+          <div class="line"><i style="width:100%"></i></div>
+          <dl>
+            <dt>목표</dt><dd>사람이 바뀌어도 유지되는 운영 표준</dd>
+            <dt>실행</dt><dd>우선순위 채널(일본 등) 운영 개선안 실행, 주니어 온보딩 가능한 운영 표준 1차 완성</dd>
+            <dt>산출</dt><dd>다음 분기 사업 운영 계획을 데이터 기반으로 제안</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="crm">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Cross-border CRM Journey</div>
+          <h2>유치부터 재구매까지, 고객 여정은 CRM으로 운영합니다</h2>
+        </div>
+      </div>
+      <div class="crm reveal">
+        <div class="journey"><div class="day">Touch 01</div><h3>유치</h3><p>현지 상담회 · 채널별 유입</p></div>
+        <div class="journey"><div class="day">Touch 02</div><h3>상담</h3><p>LINE 단일 채널 응대</p></div>
+        <div class="journey"><div class="day">Touch 03</div><h3>화상상담</h3><p>니즈 기반 제안</p></div>
+        <div class="journey"><div class="day">Touch 04</div><h3>결제</h3><p>방문 확정 · 일정 관리</p></div>
+        <div class="journey"><div class="day">Touch 05</div><h3>방문 · 경험</h3><p>현장 운영 품질 관리</p></div>
+        <div class="journey"><div class="day">D+1</div><h3>안심</h3><p>주의사항 · 만족 확인</p></div>
+        <div class="journey"><div class="day">D+7</div><h3>케어</h3><p>상태 확인 · 이슈 감지</p></div>
+        <div class="journey"><div class="day">D+30</div><h3>재구매</h3><p>상태 기반 리마인드</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">AI Operating System</div>
+          <h2>대시보드는 보고서가 아니라<br>PM의 운영 시스템입니다</h2>
+          <p>비개발자이지만 AI를 활용해 CRM 운영 시스템을 직접 구축하고, 배포와 개선까지 상시 운영합니다.</p>
+        </div>
+      </div>
+      <div class="panel sheet-ui reveal">
+        <div class="sheet-bar"><span class="sheet-dot"></span><span class="sheet-title">IPPEO_CRM_OS · SYNC / AI ANALYSIS / KPI BOARD / REPORT</span></div>
+        <div class="sheet-wrap">
+          <table>
+            <thead>
+              <tr><th>View</th><th>Source</th><th>Function</th><th>Pipeline / Logic</th><th>Status</th><th>PM Decision</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>SYNC</td><td>화상상담 앱</td><td>상담 기록 동기화</td><td class="formula">app → Supabase pull · 날짜 정규화</td><td class="good">자동 수집</td><td>누락 없는 고객 원장 유지</td></tr>
+              <tr><td>AI_ANALYSIS</td><td>고객 의견 텍스트</td><td>니즈 · 의향 분석</td><td class="formula">OpenAI 분석 → 분류 · 재분석 큐</td><td class="good">자동 분석</td><td>전환 가능 고객 우선 대응</td></tr>
+              <tr><td>KPI_BOARD</td><td>상담 · 결제 데이터</td><td>전환예정 · 기대매출</td><td class="formula">전환예정 고객 × 예상매출 자동 집계</td><td class="warn">병목 감지</td><td>월별 전환 시나리오 조정</td></tr>
+              <tr><td>REPORT</td><td>통합 데이터</td><td>AI 상담 리포트</td><td class="formula">상담 요약 → 리포트 자동 생성</td><td class="good">보고 자동화</td><td>수작업 보고 대체</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="automation-grid reveal">
+        <div class="auto"><b>상담 기록 동기화</b><p>앱과 DB를 자동 동기화해 고객 원장을 하나로 유지합니다.</p></div>
+        <div class="auto"><b>AI 의견 분석</b><p>고객 의견을 AI가 분석해 니즈와 전환 의향을 분류합니다.</p></div>
+        <div class="auto"><b>전환예정 · 기대매출 집계</b><p>전환예정 고객과 기대매출을 자동 집계해 KPI로 연결합니다.</p></div>
+        <div class="auto"><b>리포트 자동 생성</b><p>AI 상담 리포트로 수작업 보고를 대체합니다.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">PM Tool Stack</div>
+          <h2>빠른 실행을 위한 PM 도구 체계</h2>
+        </div>
+      </div>
+      <div class="tool-grid reveal">
+        <div class="tool"><div class="logo gs">GS</div><div><b>Google Sheets</b><span>KPI OS / 발송 자동화</span></div></div>
+        <div class="tool"><div class="logo sb">SB</div><div><b>Supabase</b><span>고객 DB / CRM</span></div></div>
+        <div class="tool"><div class="logo ai">AI</div><div><b>OpenAI API</b><span>고객 분석 / 리포트</span></div></div>
+        <div class="tool"><div class="logo cl">C</div><div><b>Claude</b><span>시스템 구축 / 문서화</span></div></div>
+        <div class="tool"><div class="logo gh">GH</div><div><b>GitHub · Render</b><span>배포 자동화</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fit">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Javin de Seoul Fit</div>
+          <h2>채용 공고의 주요 업무 아홉 가지,<br>전부 해본 일로 답합니다</h2>
+          <p>아래 Fit은 채용 공고의 주요 업무 9개를 순서 그대로 옮겨, 실제 수행한 업무를 하나씩 대응시켜 구성했습니다.</p>
+        </div>
+      </div>
+      <div class="fit-grid">
+        <article class="panel fit reveal">
+          <h3>01 · 국내외 사업 운영 전반 관리</h3>
+          <div class="match">
+            <div>일본 고객의 유치→상담→입국→시술→사후케어 전체 여정 운영 설계</div>
+            <div>의료기관 약 10곳 제휴 구조와 운영 정책 기반 구축</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>02 · 해외 거래처 커뮤니케이션 및 프로젝트 관리</h3>
+          <div class="match">
+            <div>도쿄 상담회에서 클리닉 3곳과 현지 파트너의 역할·일정·동선을 조율</div>
+            <div>비즈니스 영어, 중국어 HSK 6급 · 중국 5년 거주</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>03 · 국가별 프로모션 및 영업 활동 지원</h3>
+          <div class="match">
+            <div>일본 시장 상담회 모객 캠페인과 현지 영업 활동을 기획·지원</div>
+            <div>카카오톡/SMS/DM 프로모션을 정례 운영, 상품 구성 개선으로 객단가 +21%</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>04 · 채널별 매출 및 운영 데이터 분석</h3>
+          <div class="match">
+            <div>운영 KPI 4종(유치·화상상담·결제·시술 전환) 퍼널 체계 설계와 월간 운영</div>
+            <div>지표 하락 구간을 분리해 다음 액션으로 연결하는 분석 정례화</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>05 · 신규 사업 및 채널 검토 지원</h3>
+          <div class="match">
+            <div>현지 상담회라는 신규 채널을 직접 기획해 검증하고 반복 운영 구조로 정착</div>
+            <div>비개발자로서 AI를 활용해 CRM 시스템을 직접 구축한 실행력</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>06 · 사업 관련 주요 보고 자료 작성</h3>
+          <div class="match">
+            <div>주간·월간 KPI 리포트와 경영진 보고를 정례화해 운영</div>
+            <div>AI 상담 리포트 자동 생성으로 보고 작성 업무 자체를 시스템화</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>07 · 조직 내 업무 프로세스 개선</h3>
+          <div class="match">
+            <div>등급별 응대 매뉴얼과 메시지 코드 체계 표준화, 발송 업무 자동화</div>
+            <div>반복 이슈를 매뉴얼·자동화·대시보드로 구조화해 재발 방지</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>08 · 주니어 구성원 업무 피드백 및 운영 지원</h3>
+          <div class="match">
+            <div>주니어도 같은 품질로 실행할 수 있는 운영 표준과 KPI·OKR 실행시트 구축</div>
+            <div>상담 피드백 루프를 정례화해 실무 개선을 지원</div>
+          </div>
+        </article>
+        <article class="panel fit reveal">
+          <h3>09 · 유관 부서(상품기획·마케팅·디자인·영업) 협업</h3>
+          <div class="match">
+            <div>발주처로서 대행사·개발사를 핸들링하며 일정, 요건, 성과를 관리</div>
+            <div>현장 운영과 마케팅 실행을 같은 리포트로 연결해 부서 간 같은 숫자로 협업</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="wrap closing-grid">
+      <div>
+        <div class="eyebrow">Closing Statement</div>
+        <h2>운영은 브랜드의 뒤에 있지만,<br>확장의 속도는 운영 체계가 결정합니다.</h2>
+        <p>체계를 만들어 성장을 실행하는 사업기획/운영 PM — 신유경 입니다.</p>
+      </div>
+      <div class="contact-card">
+        <b>신유경 · Business Planning &amp; Operations PM</b>
+        <a href="mailto:ceres0409@gmail.com">ceres0409@gmail.com</a>
+        <a href="tel:010-3089-9889">010-3089-9889</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">© 2026 신유경 · Javin de Seoul Business Planning &amp; Operations PM Portfolio</footer>
+
+<script>
+const targets = document.querySelectorAll('.reveal');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('on');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  targets.forEach((target, index) => {
+    target.style.transitionDelay = `${Math.min(index % 4 * 55, 165)}ms`;
+    observer.observe(target);
+  });
+} else {
+  targets.forEach((target) => target.classList.add('on'));
+}
+</script>
+</body>
+</html>
